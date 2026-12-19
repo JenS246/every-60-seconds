@@ -1,0 +1,6 @@
+{
+  "build": "npm ci && npm run build",
+  "public": "dist",
+  "title": "Every 60 Seconds",
+  "description": "Watch a minute of internet activity add up."
+}

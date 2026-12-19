@@ -33,11 +33,11 @@ npm run build
 
 ## Publishing
 
-The site is published from the `main` branch by GitHub Actions and hosted on GitHub Pages.
+`jens publish every-60-seconds` builds the site and puts it live. All links inside are relative, so it works at whatever address it is given (`jens address every-60-seconds`). The older copy at GitHub Pages is frozen: it stays online for links shared before the move, and its workflow is switched off on purpose.
 
 Source: https://github.com/JenS246/every-60-seconds
 
-Live site: https://jens246.github.io/every-60-seconds/
+Live site: https://jens.games/every-60-seconds/
 
 ## Data notes
 
